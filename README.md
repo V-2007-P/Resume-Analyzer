@@ -40,6 +40,37 @@ pdfplumber,
 TF-IDF Vectorization,
 SVM (Support Vector Machine).
 
+# Setup and Usage
+
+Follow these steps to set up and run the project locally:
+
+1. **Create and activate a virtual environment:**
+   ```bash
+   python -m venv venv
+   source venv/bin/activate  # On Windows use: venv\Scripts\activate
+   ```
+
+2. **Install dependencies:**
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+3. **Download required NLTK data:**
+   ```bash
+   python download_nltk.py
+   ```
+
+4. **Train and save models (optional if pre-trained artifacts are missing):**
+   ```bash
+   python train_model.py
+   python save_model.py
+   ```
+
+5. **Run the Streamlit application:**
+   ```bash
+   streamlit run app.py
+   ```
+
 # Project Structure
 
 AI-Resume-Parser/
